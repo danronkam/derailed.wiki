@@ -1,6 +1,6 @@
 Welcome to the brailed wiki!
 
-[Brailed](https://www.grailed.com/)
+[Brailed](https://dk-derailed.herokuapp.com)
 
 # Brailed Proposal
 
