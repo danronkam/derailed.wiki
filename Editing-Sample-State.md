@@ -70,14 +70,12 @@
             }
         }
 
-        reviews: {
+        comments: {
             1: {
                 id: 1,
                 author_id: 3,
-                profile_id: 2,
                 list_id: 3,
                 body: 'great shipping but these prices are insane dude'
-                rating: 3
             }
         }
 
